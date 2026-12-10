@@ -1,37 +1,19 @@
 # Mensch, KI! · Selbstversuche zum Buch
 
-Die Selbstversuche zum Sachbuch **„Mensch, KI! Survival Guide für das KI-Zeitalter“** von Prof. Dr. Simon Nestler (in Vorbereitung). Das Buch erzählt von einundzwanzig Denkfehlern: Manche teilen Menschen und Maschinen, manche verstärkt die Maschine in uns, manche entstehen erst im Zusammenspiel. Jedes Kapitel endet mit einem Versuch, den du mit deiner eigenen KI machen kannst. Hier liegen sie, als Skills zum Kopieren oder Installieren.
+Die Selbstversuche zum Sachbuch **„Mensch, KI! Survival Guide für das KI-Zeitalter“** von Prof. Dr. Simon Nestler (in Vorbereitung). Das Buch erzählt von einundzwanzig Denkfehlern: Manche teilen Menschen und Maschinen, manche verstärkt die Maschine in uns, manche entstehen erst im Zusammenspiel. Jedes Kapitel endet mit einem Versuch, den du mit deiner eigenen KI machen kannst. Hier liegen sie, als Skills zum Kopieren oder Installieren. Den Anfang macht das Probekapitel.
 
-## Die Kapitel
+## Das Probekapitel
 
-| Nr. | Kapitel | Selbstversuche |
+**[Kapitel 10 · Warum du mit einer Maschine redest wie mit einem Menschen](kapitel-10-eliza-effekt/)** · *ELIZA-Effekt*
+
+Wir wissen, dass in der Maschine niemand sitzt, und reden trotzdem mit ihr wie mit einem Menschen. Zwei Selbstversuche lassen dich das am eigenen Bildschirm erleben:
+
+| Selbstversuch | Dauer | Was du erlebst |
 |---|---|---|
-| **Teil I · Fehler, die wir teilen** | | |
-| 1 | [Warum die Begründung lügt, obwohl niemand lügt](kapitel-01-konfabulation/) · *Konfabulation* | [erst-denken](kapitel-01-konfabulation/erst-denken/), [erst-sprechen](kapitel-01-konfabulation/erst-sprechen/), [raetsel-aufloesung](kapitel-01-konfabulation/raetsel-aufloesung/) |
-| 2 | [Warum du keine Zahl lesen solltest, bevor du urteilst](kapitel-02-ankereffekt/) · *Ankereffekt* | [anker-entferner](kapitel-02-ankereffekt/anker-entferner/), [erst-ich-dann-du](kapitel-02-ankereffekt/erst-ich-dann-du/), [gegenprobe](kapitel-02-ankereffekt/gegenprobe/) |
-| 3 | [Warum dir die Maschine fast immer zustimmt](kapitel-03-bestaetigungsfehler/) · *Bestätigungsfehler* | folgt |
-| 4 | [Warum die Antwort feststeht, bevor du fragst](kapitel-04-neutralitaetsillusion/) · *Neutralitätsillusion* | folgt |
-| 5 | [Warum du KI nicht sofort erkennst](kapitel-05-gewissheitsillusion/) · *Gewissheitsillusion* | folgt |
-| 6 | [Warum Gutachten lieber loben als prüfen](kapitel-06-mildefehler/) · *Mildefehler* | folgt |
-| 7 | [Warum Einigkeit dich misstrauisch machen sollte](kapitel-07-gruppendenken/) · *Gruppendenken* | folgt |
-| **Teil II · Fehler, die die Maschine verstärkt** | | |
-| 8 | [Warum plausibel nicht wahr ist](kapitel-08-fluessigkeitsheuristik/) · *Flüssigkeitsheuristik* | folgt |
-| 9 | [Warum du dem Computer glaubst, seit du rechnen kannst](kapitel-09-maschinenheuristik/) · *Maschinenheuristik* | folgt |
-| 10 | [Warum du mit einer Maschine redest wie mit einem Menschen](kapitel-10-eliza-effekt/) · *ELIZA-Effekt* | [das-verliebt-interview](kapitel-10-eliza-effekt/das-verliebt-interview/), [der-abschied](kapitel-10-eliza-effekt/der-abschied/) |
-| 11 | [Warum du dem Fehlerlosen misstraust](kapitel-11-perfektionsverdacht/) · *Perfektionsverdacht* | [der-verwandler](kapitel-11-perfektionsverdacht/der-verwandler/), [die-drei-richter](kapitel-11-perfektionsverdacht/die-drei-richter/) |
-| 12 | [Warum der Enkeltrick ein Update bekommen hat](kapitel-12-vertrautheitsfalle/) · *Vertrautheitsfalle* | folgt |
-| 13 | [Warum die Maschine dein Leben besser kennt als du](kapitel-13-gedaechtnisauslagerung/) · *Gedächtnisauslagerung* | [was-weisst-du-ueber-mich](kapitel-13-gedaechtnisauslagerung/was-weisst-du-ueber-mich/) |
-| 14 | [Warum du nicht mehr weißt, wer was gedacht hat](kapitel-14-quellenverwechslung/) · *Quellenverwechslung* | [der-brief](kapitel-14-quellenverwechslung/der-brief/), [wer-hat-das-gedacht](kapitel-14-quellenverwechslung/wer-hat-das-gedacht/), [zeugen-chat](kapitel-14-quellenverwechslung/zeugen-chat/) |
-| **Teil III · Fehler, die zwischen uns entstehen** | | |
-| 15 | [Warum erfahrene Piloten einem Feuer glauben, das es nicht gibt](kapitel-15-autopilot-effekt/) · *Autopilot-Effekt* | folgt |
-| 16 | [Warum Misstrauen genauso blind macht wie Vertrauen](kapitel-16-algorithmus-aversion/) · *Algorithmus-Aversion* | folgt |
-| 17 | [Warum nicht existiert, was nicht auf der Liste steht](kapitel-17-auswahlillusion/) · *Auswahlillusion* | folgt |
-| 18 | [Warum der Text besser wird und du nicht](kapitel-18-verstehensillusion/) · *Verstehensillusion* | folgt |
-| 19 | [Warum du unterschreibst, was die Maschine entschieden hat](kapitel-19-verantwortungsknautschzone/) · *Verantwortungsknautschzone* | folgt |
-| 20 | [Warum die Maschine liest, was du übersiehst](kapitel-20-einfluesterung/) · *Einflüsterung* | folgt |
-| 21 | [Warum du glaubst, dass sie irrt wie du](kapitel-21-spiegelfehler/) · *Spiegelfehler* | folgt |
+| [Der Abschied](kapitel-10-eliza-effekt/der-abschied/) | ca. 10 Minuten | Du willst ein Gespräch beenden, und die KI versucht, dich festzuhalten, so wie viele Begleiter-Apps. |
+| [Das Verliebt-Interview](kapitel-10-eliza-effekt/das-verliebt-interview/) | ca. 30–45 Minuten, ab 18 | Die KI baut sich eine Person, die zu dir passt, und kommt dir Frage für Frage näher. |
 
-Für die Kapitel mit „folgt“ kommen die Selbstversuche nach und nach dazu.
+Alle Details, Hintergründe und Quellen stehen auf der [Kapitelseite](kapitel-10-eliza-effekt/). Die Selbstversuche der anderen Kapitel kommen mit dem Buch dazu.
 
 ## So nutzt du die Skills
 
@@ -85,12 +67,14 @@ Ein Skill ist ein Ordner mit einer Datei `SKILL.md`. Oben stehen ein Name und ei
 mensch-ki/
 ├── README.md                  diese Seite
 ├── LICENSE                  MIT-Lizenz
-├── kapitel-01-konfabulation/
-│   ├── README.md              worum es im Kapitel geht, welche Skills es gibt
-│   └── erst-sprechen/
-│       ├── SKILL.md           der Skill: Kopfzeile (Name, Beschreibung) und Anleitung für die KI
-│       └── prompt.txt         derselbe Text ohne Kopfzeile, zum Kopieren
-├── … ein Ordner je Kapitel, 01 bis 21
+├── kapitel-10-eliza-effekt/
+│   ├── README.md              worum es im Kapitel geht, beide Selbstversuche im Detail
+│   ├── der-abschied/
+│   │   ├── SKILL.md           der Skill: Kopfzeile (Name, Beschreibung) und Anleitung für die KI
+│   │   └── prompt.txt         derselbe Text ohne Kopfzeile, zum Kopieren
+│   └── das-verliebt-interview/
+│       ├── SKILL.md
+│       └── prompt.txt
 ├── scripts/pakete.py          prüft die Skills, schreibt prompt.txt, baut ZIP-Dateien
 └── .github/workflows/         baut bei jeder Änderung die ZIP-Dateien unter „Releases“
 ```
