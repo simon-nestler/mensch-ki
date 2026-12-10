@@ -84,7 +84,7 @@ Ein Skill ist ein Ordner mit einer Datei `SKILL.md`. Oben stehen ein Name und ei
 ```
 mensch-ki/
 ├── README.md                  diese Seite
-├── LIZENZ.md
+├── LICENSE                  MIT-Lizenz
 ├── kapitel-01-konfabulation/
 │   ├── README.md              worum es im Kapitel geht, welche Skills es gibt
 │   └── erst-sprechen/
@@ -96,7 +96,7 @@ mensch-ki/
 ```
 
 ## Lizenz
-Texte und Prompts: [CC BY 4.0](LIZENZ.md). Der Buchtext selbst ist nicht Teil dieses Repositorys.
+Skills und Texte in diesem Repository: [MIT-Lizenz](LICENSE). Du darfst sie frei nutzen, verändern und weitergeben, wenn der Lizenzhinweis erhalten bleibt. Der Buchtext selbst ist nicht Teil dieses Repositorys.
 
 ## Rückmeldung
 Läuft ein Versuch bei dir anders als beschrieben? Ich freue mich über eine Nachricht unter [Issues](https://github.com/simon-nestler/mensch-ki/issues).
