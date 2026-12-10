@@ -1,0 +1,36 @@
+name: Skills prüfen und Pakete bauen
+
+on:
+  push:
+    branches: [main]
+    paths: ["kapitel-*/**/SKILL.md", "scripts/pakete.py", ".github/workflows/pakete-bauen.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pakete:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kopfzeilen prüfen, prompt.txt und ZIP bauen
+        run: python3 scripts/pakete.py --zip dist
+      - name: Geänderte prompt.txt zurückschreiben
+        run: |
+          if [ -n "$(git status --porcelain -- '*/prompt.txt')" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -- '*/prompt.txt'
+            git commit -m "prompt.txt aktualisiert"
+            git push
+          fi
+      - name: Release mit ZIP-Dateien
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="skills-$(date -u +%Y-%m-%d)-${{ github.run_number }}"
+          gh release create "$TAG" dist/*.zip --title "Skills, Stand $(date -u +%d.%m.%Y)" --notes "ZIP-Dateien zum Hochladen in Claude oder ChatGPT. Anleitung: INSTALLIEREN.md"
